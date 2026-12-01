@@ -1,4 +1,5 @@
-using bancoapi.Data;
+using banco_api.Data;
+using banco_api.Middleware;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +13,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+
+app.UseMiddleware<ErroMiddleware>();
 
 if (app.Environment.IsDevelopment())
 {
