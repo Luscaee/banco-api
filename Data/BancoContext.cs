@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-namespace bancoapi.Data;
+
+namespace banco_api.Data;
 
 public class BancoContext : DbContext
 {
