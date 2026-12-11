@@ -61,6 +61,7 @@ public class ErroMiddleware
     {
         NaoEncontradoException => (StatusCodes.Status404NotFound, "Recurso não encontrado."),
         RegraNegocioException => (StatusCodes.Status400BadRequest, "Regra de negócio violada."),
+        ConflitoException => (StatusCodes.Status409Conflict, "Conflito de estado"),
         _ => (StatusCodes.Status500InternalServerError, "Erro interno do servidor.")
     };
 }
