@@ -1,0 +1,1 @@
+public record AgenciaResponseDto(int Id, string Nome, string Cidade, bool Ativo);
