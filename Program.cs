@@ -11,6 +11,8 @@ builder.Services.AddDbContext<BancoContext>(options =>
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<IAgenciaRepository, AgenciaRepository>();
+builder.Services.AddScoped<IAgenciaService, AgenciaService>();
 
 var app = builder.Build();
 
